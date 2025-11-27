@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniyal Computer Academy</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+
+  <style>
+    /* Default state for the navigation links */
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #fff;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+    text-align: center;
+  }
+
+  /* Hamburger menu */
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    font-size: 30px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">DCA <br><span>Daniyal Computer Academy</span></div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Welcome to <span>Daniyal Computer Academy</span></h1>
+      <p>Your Path to Excellence in IT Training</p>
+      <p class="subtext">Elevate your skills, <br> Elevate your career:<br> Tech Institute Excelence</p>
+      <div class="hero-buttons">
+        <a href="courses.html" class="btn primary-btn">Explore Courses</a>
+        <a href="contact.html" class="btn accent-btn">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+    <!-- Introduction Section -->
+    <!-- <section class="introduction">
+        <div class="container intro-content">
+        <h2>About Daniyal Computer Academy</h2>
+        <p>
+            At Daniyal Computer Academy, located in Kolar, Karnataka, we are proud to be the first institute in the region offering top-tier IT training. We specialize in providing high-quality education across a wide range of IT courses, equipping students with the skills needed to excel in today’s tech-driven world.
+        </p>
+        <p>
+            With comprehensive courses in various fields like programming, web development, Microsoft Office, and TallyPrime, we are dedicated to helping you achieve your career goals and personal growth through expert-led training.
+        </p>
+        </div>
+    </section> -->
+    <!-- Introduction Section -->
+<section class="introduction">
+  <div class="intro-container">
+    <div class="intro-image">
+      <img src="/static/image/about1.webp" alt="Students learning at Daniyal Computer Academy" />
+    </div>
+    <div class="intro-text">
+      <h2>About Daniyal Computer Academy</h2>
+      <p> 
+        At Daniyal Computer Academy, located in Kolar, Karnataka, we are proud to be the first institute in the region offering top-tier IT training. We specialize in providing high-quality education across a wide range of IT courses, equipping students with the skills needed to excel in today’s tech-driven world.
+      </p>
+      <p>
+        With comprehensive courses in various fields like programming, web development, Microsoft Office, and TallyPrime, we are dedicated to helping you achieve your career goals and personal growth through expert-led training.
+      </p>
+    </div>
+  </div>
+</section>
+
+  
+    <!-- Course Preview Section -->
+    <!-- <section class="courses-preview">
+        <div class="container">
+        <h2>Our Courses</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+            <h3>Python Basic</h3>
+            <p>Learn the fundamentals of Python programming from scratch.</p>
+            </div>
+            <div class="course-card">
+            <h3>Python Advanced</h3>
+            <p>Take your Python skills to the next level with advanced concepts.</p>
+            </div>
+            <div class="course-card">
+            <h3>Java Basic</h3>
+            <p>Start your journey in Java programming with essential concepts.</p>
+            </div>
+            <div class="course-card">
+            <h3>Java Advanced</h3>
+            <p>Master Java with advanced programming techniques and tools.</p>
+            </div>
+            <div class="course-card">
+            <h3>C Programming</h3>
+            <p>Gain a strong foundation in one of the most powerful languages.</p>
+            </div>
+            <div class="course-card">
+            <h3>C++ Programming</h3>
+            <p>Deepen your understanding of object-oriented programming with C++.</p>
+            </div>
+            <div class="course-card">
+            <h3>Web Development</h3>
+            <p>Learn both client-side and server-side development.</p>
+            </div>
+            <div class="course-card">
+            <h3>Microsoft Office</h3>
+            <p>Master essential tools used in business environments.</p>
+            </div>
+            <div class="course-card">
+            <h3>TallyPrime</h3>
+            <p>Become proficient in one of the most widely used accounting tools.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+   -->
+        <!-- Course Preview Section -->
+        <section class="courses-preview">
+          <div class="container">
+          <h2>Our Courses</h2>
+          <div class="courses-grid">
+              <div class="course-card">
+              <h3>Python Basic</h3>
+              <p>Learn the fundamentals of Python programming from scratch.</p>
+              </div>
+              <div class="course-card">
+              <h3>Python Advanced</h3>
+              <p>Take your Python skills to the next level with advanced concepts.</p>
+              </div>
+              <div class="course-card">
+              <h3>Java Basic</h3>
+              <p>Start your journey in Java programming with essential concepts.</p>
+              </div>
+              <div class="course-card">
+              <h3>Java Advanced</h3>
+              <p>Master Java with advanced programming techniques and tools.</p>
+              </div>
+              <div class="course-card">
+              <h3>C Programming</h3>
+              <p>Gain a strong foundation in one of the most powerful languages.</p>
+              </div>
+              <div class="course-card">
+              <h3>C++ Programming</h3>
+              <p>Deepen your understanding of object-oriented programming with C++.</p>
+              </div>
+              <div class="course-card">
+              <h3>Web Development</h3>
+              <p>Learn both client-side and server-side development.</p>
+              </div>
+              <div class="course-card">
+              <h3>Microsoft Office</h3>
+              <p>Master essential tools used in business environments.</p>
+              </div>
+              <div class="course-card">
+              <h3>TallyPrime</h3>
+              <p>Become proficient in one of the most widely used accounting tools.</p>
+              </div>
+          </div>
+          </div>
+      </section>
+
+
+
+    <!-- About Section Preview -->
+    <section class="about-preview">
+        <div class="container about-content">
+        <h2>About Us</h2>
+        <p>
+            At Daniyal Computer Academy, we believe in delivering practical, hands-on training that prepares students for real-world challenges. Our mission is to nurture talent and create future leaders in technology through a blend of traditional learning and modern, industry-relevant skills.
+        </p>
+        <a href="about.html" class="btn-primary">Learn More About Us</a>
+        </div>
+    </section>
+
+    <!-- Contact Section Preview -->
+    <section class="contact-preview">
+        <div class="container contact-content">
+        <h2>Contact Us</h2>
+        <p>
+            Have questions or want to know more about our programs? Reach out to us, and our team will be happy to assist you.
+        </p>
+        <a href="contact.html" class="btn-primary">Get in Touch</a>
+        </div>
+        
+    </section>
+  
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <button class="faq-question">What is the duration of each course?</button>
+            <div class="faq-answer">Each course has a different duration. For example, Python Basic is 2 months, while Web Development is 6 months. Refer to the course page for details.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Is the training online or offline?</button>
+            <div class="faq-answer">All of our courses are conducted offline at our academy in Kolar, Karnataka.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Do I need any prior knowledge?</button>
+            <div class="faq-answer">No prior knowledge is required for basic courses. Some advanced courses may need prior programming experience.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">How can I enroll?</button>
+            <div class="faq-answer">You can enroll via the Courses page registration form or contact us directly.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Do you offer placement assistance?</button>
+            <div class="faq-answer">We provide career guidance and job preparation assistance, though not direct placements.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">How can I get in touch?</button>
+            <div class="faq-answer">Visit the Contact page or reach us via the provided email or phone number.</div>
+        </div>
+        </div>
+    </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+        <div class="footer-about">
+            <h3>DCA</h3>
+            <p>Elevate your skills, <br> Elevate your career:<br> Tech Institute Excelence</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+                <li><a href="courses.html"><i class="fa fa-book"></i> Courses</a></li>
+                <li><a href="about.html"><i class="fa fa-info-circle"></i> About</a></li>
+                <li><a href="contact.html"><i class="fa fa-envelope"></i> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p><i class="fa fa-envelope"></i> Email: info@daniyalacademy.com</p>
+            <p><i class="fa fa-phone"></i> Phone: +91-9876543210</p>
+            <p><i class="fa fa-map-marker-alt"></i> Location: Kolar, Karnataka</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Daniyal Computer Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  
+  
+  
+
+    <script>
+        // const questions = document.querySelectorAll('.faq-question');
+      
+        // questions.forEach(question => {
+        //   question.addEventListener('click', () => {
+        //     const answer = question.nextElementSibling;
+        //     answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+        //   });
+        // });
+
+        const faqButtons = document.querySelectorAll(".faq-question");
+
+        faqButtons.forEach(button => {
+          button.addEventListener("click", () => {
+            const answer = button.nextElementSibling;
+            const isOpen = answer.style.display === "block";
+            
+            // Close all answers first
+            document.querySelectorAll(".faq-answer").forEach(a => a.style.display = "none");
+
+            // Toggle current
+            answer.style.display = isOpen ? "none" : "block";
+          });
+        });
+
+
+
+         // Get the elements
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+
+  // Add event listener to the menu toggle
+  menuToggle.addEventListener('click', () => {
+    // Toggle the 'active' class to show or hide the nav links
+    navLinks.classList.toggle('active');
+  });
+      </script>
+      
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Python Basic | Daniyal Computer Academy</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  
+    <style>
+      /* Default state for the navigation links */
+  .nav-links {
+    display: flex;
+    list-style: none;
+  }
+  
+  .nav-links li {
+    margin-left: 20px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  
+  /* Mobile-specific styles */
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      background-color: #fff;
+      width: 100%;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      padding: 20px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  
+    .nav-links li {
+      margin: 15px 0;
+      text-align: center;
+    }
+  
+    /* Hamburger menu */
+    .menu-toggle {
+      display: block;
+      cursor: pointer;
+      font-size: 30px;
+    }
+  }
+    </style>
+  </head>
+  <body>
+  
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav-container">
+        <div class="logo">DCA <br><span>Daniyal Computer Academy</span></div>
+  
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/courses.html">Courses</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      </div>
+    </header>
+
+  <!-- Course Detail -->
+  <section class="course-detail">
+    <div class="container">
+      <h2 class="course-title">Python Basic Course</h2>
+      <p class="course-intro">
+        Learn the fundamentals of Python programming from scratch. This beginner-friendly course is designed to introduce you to the world of coding using Python — one of the most powerful and popular languages today.
+      </p>
+
+      <div class="course-info">
+        <ul>
+          <li><strong>Duration:</strong> 2 Months</li>
+          <li><strong>Mode:</strong> Offline (Kolar, Karnataka)</li>
+          <li><strong>Level:</strong> Beginner</li>
+          <li><strong>Language:</strong> English</li>
+          <li><strong>Instructor:</strong> Experienced Trainer</li>
+        </ul>
+      </div>
+
+      <div class="course-topics">
+        <h3>What You Will Learn</h3>
+        <ul>
+          <li>Introduction to Python & Setup</li>
+          <li>Variables, Data Types, and Operators</li>
+          <li>Conditional Statements and Loops</li>
+          <li>Functions and Modules</li>
+          <li>Basic File Handling</li>
+          <li>Lists, Tuples, and Dictionaries</li>
+          <li>Simple Projects</li>
+        </ul>
+      </div>
+
+      <a href="contact.html" class="btn-primary">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- Footer (reuse across pages) -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">Daniyal Computer Academy</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <p>Email: info@daniyalacademy.com</p>
+        <p>Phone: +91-9876543210</p>
+        <p>Location: Kolar, Karnataka</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

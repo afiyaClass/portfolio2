@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | Daniyal Computer Academy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  
+    <style>
+      /* Default state for the navigation links */
+  .nav-links {
+    display: flex;
+    list-style: none;
+  }
+  
+  .nav-links li {
+    margin-left: 20px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  
+  /* Mobile-specific styles */
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      background-color: #fff;
+      width: 100%;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      padding: 20px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  
+    .nav-links li {
+      margin: 15px 0;
+      text-align: center;
+    }
+  
+    /* Hamburger menu */
+    .menu-toggle {
+      display: block;
+      cursor: pointer;
+      font-size: 30px;
+    }
+  }
+    </style>
+  </head>
+  <body>
+  
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav-container">
+        <div class="logo">DCA <br><span>Daniyal Computer Academy</span></div>
+  
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      </div>
+    </header>
+  <section class="courses-page">
+    <div class="container">
+      <h1>Our Courses</h1>
+      <div class="courses-grid">
+
+        <!-- Single Course Card -->
+        <div class="course-card">
+          <h3>Python Basic</h3>
+          <p>Learn the fundamentals of Python programming from scratch.</p>
+          <a href="/courses/python-basic.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>Python Advanced</h3>
+          <p>Take your Python skills to the next level with advanced concepts.</p>
+          <a href="python-advanced.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>Java Basic</h3>
+          <p>Start your journey in Java programming with essential concepts.</p>
+          <a href="java-basic.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>Java Advanced</h3>
+          <p>Master Java with advanced programming techniques and tools.</p>
+          <a href="java-advanced.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>C Programming</h3>
+          <p>Gain a strong foundation in one of the most powerful languages.</p>
+          <a href="c-programming.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>C++ Programming</h3>
+          <p>Deepen your understanding of object-oriented programming with C++.</p>
+          <a href="cpp-programming.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>Web Development</h3>
+          <p>Learn full-stack web development — front-end and back-end.</p>
+          <a href="web-development.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>Microsoft Office</h3>
+          <p>Master essential office tools used in business environments.</p>
+          <a href="ms-office.html" class="btn-primary">Learn More</a>
+        </div>
+
+        <div class="course-card">
+          <h3>TallyPrime</h3>
+          <p>Become proficient in one of the most widely used accounting software.</p>
+          <a href="tallyprime.html" class="btn-primary">Learn More</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-course">
+    <div class="container contact-course-container">
+      <div class="contact-form-box">
+        <h2>Get in Touch</h2>
+        <p>Interested in a course? Submit your details and we’ll reach out!</p>
+        <form action="#" method="POST" class="contact-form">
+          <input type="text" name="name" placeholder="Enter your name" required />
+          <input type="tel" name="phone" placeholder="Enter your phone number" required />
+          <button type="submit" class="btn-primary">Submit</button>
+        </form>
+      </div>
+
+      <div class="contact-details-box">
+        <h3>Contact Information</h3>
+        <p><strong>Email:</strong> info@daniyalacademy.com</p>
+        <p><strong>Phone:</strong> +91-9876543210</p>
+        <p><strong>Address:</strong> Kolar, Karnataka</p>
+        <p><strong>Office Hours:</strong> Mon–Sat, 9:00 AM – 6:00 PM</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Reuse your Footer here -->
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+        <div class="footer-about">
+            <h3>Daniyal Computer Academy</h3>
+            <p>Your Path to Excellence in IT Training</p>
+        </div>
+    
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: info@daniyalacademy.com</p>
+            <p>Phone: +91-9876543210</p>
+            <p>Location: Kolar, Karnataka</p>
+        </div>
+        </div>
+    
+        <div class="footer-bottom">
+        <p>&copy; 2025 Daniyal Computer Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
